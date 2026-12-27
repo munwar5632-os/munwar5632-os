@@ -121,6 +121,13 @@ AI Support Desk combines conversational AI, knowledge-base retrieval and human s
 ![AI Agents](https://img.shields.io/badge/AI_Agents-9333EA?style=flat-square)
 ![Embeddings](https://img.shields.io/badge/Embeddings-0284C7?style=flat-square)
 
+### AI-Assisted Engineering Tools
+
+![Antigravity CLI](https://img.shields.io/badge/Google_Antigravity_CLI-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Gemini Helium](https://img.shields.io/badge/Gemini_Helium-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+
 ---
 
 ## 🏗️ System Architecture
@@ -197,17 +204,33 @@ Graduated in 2025
 
 ---
 
-## Development Approach
+## 🤖 AI-Assisted Engineering & Tools
 
-I use AI-assisted development tools to support implementation,
-debugging, testing and documentation.
+I use Google Antigravity CLI with Gemini Helium to support
+full-stack application engineering, technical problem-solving
+and software quality improvement.
 
-My focus is on understanding system architecture, tracing data
-flows, validating application behavior, identifying defects
-and improving software reliability.
+My AI-assisted engineering workflow includes:
 
-I continue to strengthen my programming fundamentals and
-independent problem-solving skills through hands-on practice.
+- Structured prompting and requirement decomposition
+- System architecture planning and evaluation
+- Multi-service application implementation
+- Code review and debugging
+- Root cause analysis and defect resolution
+- Automated testing and regression verification
+- CI/CD pipeline troubleshooting
+- Docker container security hardening
+- Technical documentation and architecture visualization
+
+I actively guide AI-generated implementations, evaluate
+technical decisions, manually validate application workflows
+and identify improvements through iterative testing.
+
+### AI Tools
+
+- Google Antigravity CLI — Gemini Helium
+- ChatGPT — Technical analysis and engineering guidance
+- Ollama — Local LLM inference
 
 ---
 
